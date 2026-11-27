@@ -5,6 +5,15 @@ explainers, and employee communications. It covers the communication side: one m
 content structure, writing, accuracy, accessibility, a reusable master prompt, and a quality
 checklist.
 
+## Source
+
+Original skill by นายธนเดช ธรรมณวโสฬส, published at
+<https://km4u.ntplc.co.th/content/6abaf5f1e1b819915944ba17>.
+
+This repo is an adapted copy. The color palette and background rules in section 3 and the
+DESIGN DIRECTION paragraph of the master prompt were changed to match `nt-brand-guidelines`.
+Everything else is kept as in the original.
+
 ## Install
 
 Claude Code / Claude Desktop:
